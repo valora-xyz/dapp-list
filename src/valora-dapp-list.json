@@ -394,6 +394,15 @@
       "url": "https://www.gooddrops.xyz/",
       "listOnAndroid": true,
       "listOnIos": true
+    },
+    {
+      "name": "Esusu",
+      "id": "esusu",
+      "categoryId": "spend",
+      "categories": ["spend", "finance-tools"],
+      "url": "https://www.esusuafrica.com/",
+      "listOnAndroid": true,
+      "listOnIos": true
     }
   ]
 }
