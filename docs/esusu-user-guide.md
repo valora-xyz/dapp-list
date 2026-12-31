@@ -20,4 +20,4 @@ Availability depends on the country and provider.
 
 ## Use Esusu AI
 
-Open [Chat](https://www.esusuafrica.com/chat), enter your question, and review the response. Confirm any proposed wallet transaction in Valora only after checking its details.
+Open [Chat](https://www.esusuafrica.com/chat), enter your question, and review the response. You can also ask for gas fees via Esusu AI chat. Confirm any proposed wallet transaction in Valora only after checking its details.
